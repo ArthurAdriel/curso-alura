@@ -19,9 +19,16 @@ const calculadora = {
     }}
 };
 
-
+calculadora.calcularMedia = function(array) {
+    let soma = 0;
+    for(let i = 0; i < array.length; i++) {
+        soma = soma + array[i]
+    }
+    return soma / array.length
+}
 
 console.log(calculadora.soma(10,3));
 console.log(calculadora.subtracao(15,2));
 console.log(calculadora.multiplicacao(13,1));
 console.log(calculadora.divisao(26,2));
+console.log(calculadora.calcularMedia([26,0]));
