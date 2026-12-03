@@ -5,3 +5,12 @@ const carro = {
     cor: "Azul"
 }
 
+for(chave in carro){
+    console.log(`${chave}: ${carro[chave]}`);
+}
+
+carro.dono = "Jason Duval"
+
+for(chave in carro){
+    console.log(`${chave}: ${carro[chave]}`);
+}
