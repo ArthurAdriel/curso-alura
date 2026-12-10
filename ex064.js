@@ -49,6 +49,10 @@ const carroComNovosDetalhes = {
     ...carroNovo
 }
 
-for(chave in carro){
-    console.log(carro[chave])
+for (const chave in carroComNovosDetalhes) {
+    if (typeof carroComNovosDetalhes[chave] !== "function") {
+        console.log(`${chave}: ${carroComNovosDetalhes[chave]}`);
+    }
 }
+
+console.log("Placa no carro original:", carro.placa);
